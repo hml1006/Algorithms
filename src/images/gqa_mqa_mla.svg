@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-label="GQA / MQA / MLA：压缩 KV Cache">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="430" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">GQA / MQA / MLA：压缩 KV Cache</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">Q 保持多头，K/V 共享或压缩，显存大幅下降</text>
+<text x="40" y="114" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#4A6FA5" text-anchor="start">MHA</text>
+<text x="40" y="134" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">每头独立 K/V</text>
+<rect x="150" y="86" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="176" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q1</text>
+<rect x="212" y="86" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="238" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q2</text>
+<rect x="274" y="86" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="300" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q3</text>
+<rect x="336" y="86" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="362" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q4</text>
+<rect x="430" y="86" width="50" height="30" rx="5" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="455.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">K1/V1</text>
+<rect x="490" y="86" width="50" height="30" rx="5" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="515.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">K2/V2</text>
+<rect x="550" y="86" width="50" height="30" rx="5" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="575.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">K3/V3</text>
+<rect x="610" y="86" width="50" height="30" rx="5" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="635.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">K4/V4</text>
+<line x1="176" y1="116" x2="455.0" y2="120" stroke="#4A6FA5" stroke-width="1.2"/>
+<line x1="238" y1="116" x2="515.0" y2="120" stroke="#4A6FA5" stroke-width="1.2"/>
+<line x1="300" y1="116" x2="575.0" y2="120" stroke="#4A6FA5" stroke-width="1.2"/>
+<line x1="362" y1="116" x2="635.0" y2="120" stroke="#4A6FA5" stroke-width="1.2"/>
+<text x="720" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="start">KV 组数: 4</text>
+<text x="720" y="126" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">原始 Transformer</text>
+<text x="40" y="202" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#3A7D5E" text-anchor="start">GQA</text>
+<text x="40" y="222" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">每组共享 K/V</text>
+<rect x="150" y="174" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="176" y="194" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q1</text>
+<rect x="212" y="174" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="238" y="194" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q2</text>
+<rect x="274" y="174" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="300" y="194" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q3</text>
+<rect x="336" y="174" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="362" y="194" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q4</text>
+<rect x="430" y="174" width="110" height="30" rx="5" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="485.0" y="194" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">K1/V1</text>
+<rect x="550" y="174" width="110" height="30" rx="5" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="605.0" y="194" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">K2/V2</text>
+<line x1="176" y1="204" x2="485.0" y2="208" stroke="#3A7D5E" stroke-width="1.2"/>
+<line x1="238" y1="204" x2="485.0" y2="208" stroke="#3A7D5E" stroke-width="1.2"/>
+<line x1="300" y1="204" x2="605.0" y2="208" stroke="#3A7D5E" stroke-width="1.2"/>
+<line x1="362" y1="204" x2="605.0" y2="208" stroke="#3A7D5E" stroke-width="1.2"/>
+<text x="720" y="194" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="start">KV 组数: 2</text>
+<text x="720" y="214" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">LLaMA-2/3, Qwen</text>
+<text x="40" y="290" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#D9822B" text-anchor="start">MQA</text>
+<text x="40" y="310" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">全部共享 1 组</text>
+<rect x="150" y="262" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="176" y="282" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q1</text>
+<rect x="212" y="262" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="238" y="282" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q2</text>
+<rect x="274" y="262" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="300" y="282" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q3</text>
+<rect x="336" y="262" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="362" y="282" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q4</text>
+<rect x="430" y="262" width="230" height="30" rx="5" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="545.0" y="282" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">K1/V1</text>
+<line x1="176" y1="292" x2="545.0" y2="296" stroke="#D9822B" stroke-width="1.2"/>
+<line x1="238" y1="292" x2="545.0" y2="296" stroke="#D9822B" stroke-width="1.2"/>
+<line x1="300" y1="292" x2="545.0" y2="296" stroke="#D9822B" stroke-width="1.2"/>
+<line x1="362" y1="292" x2="545.0" y2="296" stroke="#D9822B" stroke-width="1.2"/>
+<text x="720" y="282" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="start">KV 组数: 1</text>
+<text x="720" y="302" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">PaLM, Falcon</text>
+<text x="40" y="378" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#C0504D" text-anchor="start">MLA</text>
+<text x="40" y="398" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">K/V 压成潜向量</text>
+<rect x="150" y="350" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="176" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q1</text>
+<rect x="212" y="350" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="238" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q2</text>
+<rect x="274" y="350" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="300" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q3</text>
+<rect x="336" y="350" width="52" height="30" rx="5" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="362" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">Q4</text>
+<rect x="430" y="350" width="100" height="30" rx="5" fill="#FBE9E7" stroke="#C0504D" stroke-width="1.6"/>
+<text x="480" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">潜向量 c</text>
+<line x1="532" y1="365" x2="576" y2="365" stroke="#C0504D" stroke-width="2" marker-end="url(#ar-red)"/>
+<rect x="580" y="350" width="100" height="30" rx="5" fill="#FBE9E7" stroke="#C0504D" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="630" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#283747" text-anchor="middle">展开 K/V</text>
+<line x1="176" y1="380" x2="480" y2="384" stroke="#C0504D" stroke-width="1.2"/>
+<line x1="238" y1="380" x2="480" y2="384" stroke="#C0504D" stroke-width="1.2"/>
+<line x1="300" y1="380" x2="480" y2="384" stroke="#C0504D" stroke-width="1.2"/>
+<line x1="362" y1="380" x2="480" y2="384" stroke="#C0504D" stroke-width="1.2"/>
+<text x="720" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="start">KV 显存再降</text>
+<text x="720" y="390" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="start">DeepSeek-V2/V3</text>
+<text x="480" y="418" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="middle">Q 头数不变 → 表达力保留；K/V 共享/压缩 → KV Cache 显存砍到 1/4~1/8 甚至更低</text>
+</svg>

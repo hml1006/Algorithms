@@ -407,6 +407,33 @@
 | 对齐税 | Alignment Tax | 对齐后某些能力下降的现象 |
 | 越狱 | Jailbreak | 绕过模型安全限制的提示 |
 | 提示注入 | Prompt Injection | 在输入中埋指令劫持模型 |
+| GRPO | Group Relative Policy Optimization | 去掉 Critic，用组内相对排名估计优势 |
+| GAE | Generalized Advantage Estimation | 用 λ 在 TD 和蒙特卡洛之间插值估计优势 |
+| PRM / ORM | Process / Outcome Reward Model | 奖励推理每一步 vs 只奖励最终答案 |
+| 红队 | Red Teaming | 主动扮演攻击者测试模型安全边界 |
+| GQA / MQA | Grouped / Multi-Query Attention | 多头共享 K/V，压缩 KV Cache |
+| MLA | Multi-head Latent Attention | 把 K/V 压成低维潜向量再展开 |
+| Chinchilla | Chinchilla Scaling | 给定算力，参数与 token 应同比例增长 |
+| Prefill / Decode | Prefill / Decode | 推理两阶段：处理 prompt vs 逐 token 生成 |
+| TTFT / TPOT | Time To First Token / Per Output Token | 首 token 延迟 / 每 token 延迟 |
+| PagedAttention | PagedAttention | 像 OS 内存分页一样管理 KV Cache |
+| 上下文学习 | In-Context Learning | 从 prompt 示例中学任务，不更新参数 |
+| 约束解码 | Constrained Decoding | 采样时屏蔽不合法 token，保证输出格式 |
+| 知识蒸馏 | Knowledge Distillation | 用大模型输出训练小模型 |
+| 灾难性遗忘 | Catastrophic Forgetting | 微调新任务后忘掉旧能力 |
+| 差分隐私 | Differential Privacy | 加噪声使单条数据影响有界 |
+| 模型崩溃 | Model Collapse | 纯合成数据训练导致分布退化 |
+| ViT | Vision Transformer | 把图像切成 patch token 用 Transformer 处理 |
+| GNN | Graph Neural Network | 消息传递处理图结构数据 |
+| 朴素贝叶斯 | Naive Bayes | 假设特征条件独立的概率分类器 |
+| 集成学习 | Ensemble Learning | Bagging/Boosting/Stacking 组合多模型 |
+| SHAP / LIME | SHAP / LIME | 模型可解释性工具 |
+| GraphRAG | GraphRAG | 先建实体关系图再按图检索 |
+| ReAct | ReAct | 思考与行动交替的 Agent 模式 |
+| 机制可解释性 | Mechanistic Interpretability | 从内部电路理解模型行为 |
+| GAN / VAE | GAN / VAE | 对抗生成 / 变分自编码器 |
+| 梯度裁剪 | Gradient Clipping | 限制梯度范数防爆炸 |
+| 学习率调度 | LR Schedule | warmup + 余弦衰减等动态调整策略 |
 
 ---
 

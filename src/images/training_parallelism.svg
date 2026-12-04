@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="3D 并行：千亿模型怎么放进 GPU 集群">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="440" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">3D 并行：千亿模型怎么放进 GPU 集群</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">数据并行 × 张量并行 × 流水线并行 + ZeRO 分片</text>
+<rect x="30" y="80" width="190" height="150" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/><path d="M40,80 h170 a10,10 0 0 1 10,10 v30 h-190 v-30 a10,10 0 0 1 10,-10 z" fill="#4A6FA5"/><text x="125.0" y="107" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">数据并行 DP</text>
+<text x="125" y="140" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">每卡放完整模型</text>
+<text x="125" y="164" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">切分数据 batch</text>
+<text x="125" y="188" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">梯度 AllReduce</text>
+<rect x="270" y="80" width="190" height="150" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/><path d="M280,80 h170 a10,10 0 0 1 10,10 v30 h-190 v-30 a10,10 0 0 1 10,-10 z" fill="#D9822B"/><text x="365.0" y="107" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">张量并行 TP</text>
+<text x="365" y="140" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">每层矩阵切到多卡</text>
+<text x="365" y="164" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">节点内 NVLink</text>
+<text x="365" y="188" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">每层都通信</text>
+<rect x="510" y="80" width="190" height="150" rx="10" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/><path d="M520,80 h170 a10,10 0 0 1 10,10 v30 h-190 v-30 a10,10 0 0 1 10,-10 z" fill="#3A7D5E"/><text x="605.0" y="107" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">流水线并行 PP</text>
+<text x="605" y="140" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">不同层放不同卡</text>
+<text x="605" y="164" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">层间传激活</text>
+<text x="605" y="188" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">有气泡需调度</text>
+<rect x="750" y="80" width="190" height="150" rx="10" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/><path d="M760,80 h170 a10,10 0 0 1 10,10 v30 h-190 v-30 a10,10 0 0 1 10,-10 z" fill="#7B5EA7"/><text x="845.0" y="107" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ZeRO / FSDP</text>
+<text x="845" y="140" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">优化器/梯度/参数</text>
+<text x="845" y="164" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">分片到多卡</text>
+<text x="845" y="188" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">按需聚合</text>
+<text x="480" y="272" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">实际组合：节点内 TP（NVLink 高带宽）× 跨节点 PP/DP（InfiniBand）</text>
+<rect x="120" y="292" width="220" height="80" rx="8" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="230" y="312" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#283747" text-anchor="middle">节点 1</text>
+<rect x="136" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="157" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU0</text>
+<rect x="186" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="207" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU1</text>
+<rect x="236" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="257" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU2</text>
+<rect x="286" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="307" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU3</text>
+<text x="230" y="368" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">TP=4 (NVLink)</text>
+<rect x="390" y="292" width="220" height="80" rx="8" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="500" y="312" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#283747" text-anchor="middle">节点 2</text>
+<rect x="406" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="427" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU0</text>
+<rect x="456" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="477" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU1</text>
+<rect x="506" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="527" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU2</text>
+<rect x="556" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="577" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU3</text>
+<text x="500" y="368" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">TP=4 (NVLink)</text>
+<rect x="660" y="292" width="220" height="80" rx="8" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="770" y="312" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#283747" text-anchor="middle">节点 3</text>
+<rect x="676" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="697" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU0</text>
+<rect x="726" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="747" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU1</text>
+<rect x="776" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="797" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU2</text>
+<rect x="826" y="322" width="42" height="34" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="847" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" font-weight="normal" fill="#283747" text-anchor="middle">GPU3</text>
+<text x="770" y="368" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">TP=4 (NVLink)</text>
+<line x1="342" y1="332" x2="386" y2="332" stroke="#8A99A8" stroke-width="1.6" marker-end="url(#ar-gray)"/>
+<line x1="612" y1="332" x2="656" y2="332" stroke="#8A99A8" stroke-width="1.6" marker-end="url(#ar-gray)"/>
+<text x="480" y="400" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">PP 跨节点传激活 · DP 跨节点同步梯度 · ZeRO 分片省显存</text>
+<text x="480" y="424" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">混合精度 BF16/FP16 + 梯度累积 + 激活检查点 + warmup/余弦调度 = 训练稳定性工程</text>
+</svg>

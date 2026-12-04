@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-label="GRPO vs PPO：去掉 Critic，用组内排名">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="470" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">GRPO vs PPO：去掉 Critic，用组内排名</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">同一问题采样一组回答，相对优势替代价值网络</text>
+<text x="40" y="100" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="18" font-weight="bold" fill="#D9822B" text-anchor="start">PPO</text>
+<rect x="110" y="80" width="130" height="66" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="175.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">策略模型</text>
+<text x="175.0" y="128" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">生成回答</text>
+<line x1="242" y1="113" x2="286" y2="113" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<rect x="290" y="80" width="130" height="66" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="355.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">奖励模型</text>
+<text x="355.0" y="128" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">打分 r</text>
+<line x1="422" y1="113" x2="466" y2="113" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<rect x="470" y="80" width="130" height="66" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="535.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">Critic</text>
+<text x="535.0" y="128" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">估计 V(s)</text>
+<line x1="602" y1="113" x2="646" y2="113" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<rect x="650" y="80" width="130" height="66" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="715.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">优势 A</text>
+<text x="715.0" y="128" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">r - V(s)</text>
+<line x1="782" y1="113" x2="816" y2="113" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<rect x="820" y="80" width="130" height="66" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="885.0" y="106" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">裁剪更新</text>
+<text x="885.0" y="128" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">策略↑</text>
+<text x="535" y="172" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">需要额外训练一个 Critic 网络</text>
+<text x="40" y="232" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="18" font-weight="bold" fill="#3A7D5E" text-anchor="start">GRPO</text>
+<rect x="110" y="212" width="130" height="66" rx="10" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="175" y="238" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">同一问题</text>
+<text x="175" y="260" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">采样 G 个回答</text>
+<line x1="242" y1="245" x2="286" y2="245" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="290" y="206" width="200" height="80" rx="8" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="390" y="228" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#283747" text-anchor="middle">回答组 (G=16)</text>
+<rect x="302" y="240" width="40" height="30" rx="5" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="322" y="260" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">r1</text>
+<rect x="348" y="240" width="40" height="30" rx="5" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="368" y="260" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">r2</text>
+<rect x="394" y="240" width="40" height="30" rx="5" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="414" y="260" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">r3</text>
+<rect x="440" y="240" width="40" height="30" rx="5" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="460" y="260" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">r4</text>
+<text x="390" y="282" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="middle">…</text>
+<line x1="492" y1="245" x2="536" y2="245" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="540" y="212" width="170" height="66" rx="10" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="625" y="236" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">组内归一化</text>
+<text x="625" y="258" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">Aᵢ=(rᵢ-μ)/σ</text>
+<line x1="712" y1="245" x2="756" y2="245" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="760" y="212" width="130" height="66" rx="10" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="825" y="238" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">裁剪更新</text>
+<text x="825" y="260" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">无需 Critic</text>
+<rect x="40" y="320" width="880" height="56" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="480" y="344" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">GRPO 用“同题兄弟回答的排名”替代 Critic 的绝对估值</text>
+<text x="480" y="364" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">省掉价值网络 → 显存减半、实现更简、方差更小；DeepSeek-R1 的核心算法</text>
+<rect x="40" y="396" width="880" height="48" rx="8" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="480" y="425" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#283747" text-anchor="middle">配合 RLVR（答案可验证）：问题→采样G条推理链→验证答案→组内优势→GRPO更新→重复</text>
+</svg>

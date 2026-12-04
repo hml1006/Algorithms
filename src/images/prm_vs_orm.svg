@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="400" viewBox="0 0 940 400" role="img" aria-label="PRM vs ORM：奖励过程还是奖励结果">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient></defs>
+<rect x="0" y="0" width="940" height="400" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">PRM vs ORM：奖励过程还是奖励结果</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">推理链的信用分配粒度决定训练信号质量</text>
+<text x="40" y="96" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#D9822B" text-anchor="start">ORM（结果奖励）</text>
+<rect x="60" y="110" width="120" height="44" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="120" y="137" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤1</text>
+<line x1="182" y1="132" x2="206" y2="132" stroke="#8A99A8" stroke-width="2" marker-end="url(#ar-gray)"/>
+<rect x="210" y="110" width="120" height="44" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="270" y="137" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤2</text>
+<line x1="332" y1="132" x2="356" y2="132" stroke="#8A99A8" stroke-width="2" marker-end="url(#ar-gray)"/>
+<rect x="360" y="110" width="120" height="44" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="420" y="137" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤3</text>
+<line x1="482" y1="132" x2="506" y2="132" stroke="#8A99A8" stroke-width="2" marker-end="url(#ar-gray)"/>
+<rect x="510" y="110" width="120" height="44" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="570" y="137" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤4</text>
+<line x1="632" y1="132" x2="656" y2="132" stroke="#8A99A8" stroke-width="2" marker-end="url(#ar-gray)"/>
+<rect x="660" y="110" width="120" height="44" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="720" y="137" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">答案</text>
+<rect x="660" y="166" width="120" height="36" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="720" y="189" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">✓/✗ 最终答案</text>
+<line x1="720" y1="154" x2="720" y2="164" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<text x="400" y="224" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">只看最后一步 → 中间错了但蒙对也给正奖励</text>
+<text x="40" y="268" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#3A7D5E" text-anchor="start">PRM（过程奖励）</text>
+<rect x="60" y="282" width="120" height="44" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="120" y="309" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤1</text>
+<line x1="182" y1="304" x2="206" y2="304" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="90" y="334" width="60" height="26" rx="4" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="120" y="352" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">r1</text>
+<rect x="210" y="282" width="120" height="44" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="270" y="309" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤2</text>
+<line x1="332" y1="304" x2="356" y2="304" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="240" y="334" width="60" height="26" rx="4" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="270" y="352" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">r2</text>
+<rect x="360" y="282" width="120" height="44" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="420" y="309" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤3</text>
+<line x1="482" y1="304" x2="506" y2="304" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="390" y="334" width="60" height="26" rx="4" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="420" y="352" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">r3</text>
+<rect x="510" y="282" width="120" height="44" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="570" y="309" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">步骤4</text>
+<line x1="632" y1="304" x2="656" y2="304" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="540" y="334" width="60" height="26" rx="4" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="570" y="352" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">r4</text>
+<rect x="660" y="282" width="120" height="44" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="720" y="309" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">答案</text>
+<rect x="690" y="334" width="60" height="26" rx="4" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="720" y="352" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">r5</text>
+<text x="400" y="386" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">每步都打分 → 信用分配精细，能引导正确推理路径；但标注/验证成本高</text>
+</svg>
