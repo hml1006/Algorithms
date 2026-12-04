@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="548" viewBox="0 0 900 548" role="img" aria-label="四种学习范式：数据与反馈的区别">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="900" height="548" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">四种学习范式：数据与反馈的区别</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">监督看答案，无监督找结构，自监督自己造题，强化学习看奖励</text>
+<rect x="24" y="72" width="414" height="214" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/><path d="M34,72 h394 a10,10 0 0 1 10,10 v30 h-414 v-30 a10,10 0 0 1 10,-10 z" fill="#4A6FA5"/><text x="231.0" y="99" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">监督学习 · 有标签</text>
+<text x="40" y="238" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="start">每个样本都有标准答案 y</text>
+<text x="40" y="262" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="start">典型任务：分类、回归</text>
+<rect x="52" y="140" width="88" height="52" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="96" y="171" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="normal" fill="#283747" text-anchor="middle">输入 x</text>
+<rect x="182" y="140" width="88" height="52" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="226" y="171" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="normal" fill="#283747" text-anchor="middle">模型</text>
+<rect x="312" y="140" width="96" height="52" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="360" y="164" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="middle">预测 y</text>
+<text x="360" y="182" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#6B7A8C" text-anchor="middle">（垃圾/正常）</text>
+<line x1="140" y1="166" x2="178" y2="166" stroke="#4A6FA5" stroke-width="2" marker-end="url(#ar-blue)"/>
+<line x1="270" y1="166" x2="308" y2="166" stroke="#4A6FA5" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="462" y="72" width="414" height="214" rx="10" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/><path d="M472,72 h394 a10,10 0 0 1 10,10 v30 h-414 v-30 a10,10 0 0 1 10,-10 z" fill="#3A7D5E"/><text x="669.0" y="99" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">无监督学习 · 无标签</text>
+<text x="478" y="238" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="start">没有答案，自动发现数据结构</text>
+<text x="478" y="262" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="start">典型任务：聚类、降维</text>
+<circle cx="516" cy="164" r="5" fill="#3A7D5E"/>
+<circle cx="546" cy="156" r="5" fill="#3A7D5E"/>
+<circle cx="568" cy="182" r="5" fill="#3A7D5E"/>
+<circle cx="536" cy="198" r="5" fill="#3A7D5E"/>
+<circle cx="554" cy="210" r="5" fill="#3A7D5E"/>
+<circle cx="636" cy="196" r="5" fill="#3A7D5E"/>
+<circle cx="666" cy="188" r="5" fill="#3A7D5E"/>
+<circle cx="688" cy="214" r="5" fill="#3A7D5E"/>
+<circle cx="656" cy="230" r="5" fill="#3A7D5E"/>
+<circle cx="674" cy="242" r="5" fill="#3A7D5E"/>
+<circle cx="758" cy="154" r="5" fill="#3A7D5E"/>
+<circle cx="788" cy="146" r="5" fill="#3A7D5E"/>
+<circle cx="810" cy="172" r="5" fill="#3A7D5E"/>
+<circle cx="778" cy="188" r="5" fill="#3A7D5E"/>
+<circle cx="796" cy="200" r="5" fill="#3A7D5E"/>
+<rect x="24" y="312" width="414" height="214" rx="10" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/><path d="M34,312 h394 a10,10 0 0 1 10,10 v30 h-414 v-30 a10,10 0 0 1 10,-10 z" fill="#7B5EA7"/><text x="231.0" y="339" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">自监督学习 · 自己造标签</text>
+<text x="40" y="478" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="start">标签来自数据本身，不需要人工标注</text>
+<text x="40" y="502" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="start">大模型预训练的核心</text>
+<rect x="54" y="376" width="76" height="42" rx="8" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="92" y="402" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="middle">今天</text>
+<rect x="142" y="376" width="76" height="42" rx="8" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="180" y="402" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="middle">天气</text>
+<rect x="230" y="376" width="76" height="42" rx="8" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="268" y="402" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="middle">真</text>
+<rect x="318" y="376" width="76" height="42" rx="8" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="356" y="402" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#D9822B" text-anchor="middle">[MASK]</text>
+<line x1="354" y1="397" x2="354" y2="432" stroke="#7B5EA7" stroke-width="2" marker-end="url(#ar-purple)"/>
+<rect x="282" y="436" width="144" height="36" rx="8" fill="#F1ECF8" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="354" y="459" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">预测：好</text>
+<rect x="462" y="312" width="414" height="214" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/><path d="M472,312 h394 a10,10 0 0 1 10,10 v30 h-414 v-30 a10,10 0 0 1 10,-10 z" fill="#D9822B"/><text x="669.0" y="339" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">强化学习 · 延迟奖励</text>
+<text x="478" y="478" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#283747" text-anchor="start">通过试错最大化长期回报</text>
+<text x="478" y="502" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="start">典型：游戏、机器人、对齐</text>
+<rect x="502" y="378" width="112" height="56" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="558" y="411" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="normal" fill="#283747" text-anchor="middle">智能体</text>
+<rect x="720" y="378" width="112" height="56" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="776" y="411" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="normal" fill="#283747" text-anchor="middle">环境</text>
+<line x1="616" y1="394" x2="716" y2="394" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<text x="666" y="385" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">动作</text>
+<line x1="716" y1="420" x2="616" y2="420" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<text x="666" y="440" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">状态 + 奖励</text>
+</svg>

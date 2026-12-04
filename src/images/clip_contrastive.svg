@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="CLIP：把图像和文本映射到同一个语义空间">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="900" height="470" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">CLIP：把图像和文本映射到同一个语义空间</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">配对的图文拉近，不配对的推远；训练后可直接做零样本分类</text>
+<rect x="60" y="88" width="76" height="54" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="98" y="120" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">猫图</text>
+<line x1="98" y1="144" x2="210" y2="178" stroke="#4A6FA5" stroke-width="1.4" marker-end="url(#ar-blue)"/>
+<rect x="160" y="88" width="76" height="54" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="198" y="120" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">狗图</text>
+<line x1="198" y1="144" x2="210" y2="178" stroke="#4A6FA5" stroke-width="1.4" marker-end="url(#ar-blue)"/>
+<rect x="260" y="88" width="76" height="54" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="298" y="120" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="middle">车图</text>
+<line x1="298" y1="144" x2="210" y2="178" stroke="#4A6FA5" stroke-width="1.4" marker-end="url(#ar-blue)"/>
+<rect x="120" y="182" width="180" height="48" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="210" y="211" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">图像编码器</text>
+<rect x="590" y="88" width="84" height="54" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="632" y="120" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">一只猫</text>
+<line x1="632" y1="144" x2="720" y2="178" stroke="#D9822B" stroke-width="1.4" marker-end="url(#ar-orange)"/>
+<rect x="690" y="88" width="84" height="54" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="732" y="120" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">一只狗</text>
+<line x1="732" y1="144" x2="720" y2="178" stroke="#D9822B" stroke-width="1.4" marker-end="url(#ar-orange)"/>
+<rect x="790" y="88" width="84" height="54" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="832" y="120" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#283747" text-anchor="middle">一辆汽车</text>
+<line x1="832" y1="144" x2="720" y2="178" stroke="#D9822B" stroke-width="1.4" marker-end="url(#ar-orange)"/>
+<rect x="630" y="182" width="180" height="48" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="720" y="211" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="middle">文本编码器</text>
+<text x="465" y="212" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="middle">→ 同一向量空间 ←</text>
+<text x="284" y="320" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="end">图1</text>
+<text x="284" y="364" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="end">图2</text>
+<text x="284" y="408" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="end">图3</text>
+<text x="342.0" y="284" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">文1</text>
+<text x="426.0" y="284" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">文2</text>
+<text x="510.0" y="284" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">文3</text>
+<rect x="300" y="292" width="78" height="38" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="339.0" y="318" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#3A7D5E" text-anchor="middle">高</text>
+<rect x="384" y="292" width="78" height="38" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="423.0" y="318" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#6B7A8C" text-anchor="middle">低</text>
+<rect x="468" y="292" width="78" height="38" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="507.0" y="318" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#6B7A8C" text-anchor="middle">低</text>
+<rect x="300" y="336" width="78" height="38" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="339.0" y="362" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#6B7A8C" text-anchor="middle">低</text>
+<rect x="384" y="336" width="78" height="38" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="423.0" y="362" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#3A7D5E" text-anchor="middle">高</text>
+<rect x="468" y="336" width="78" height="38" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="507.0" y="362" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#6B7A8C" text-anchor="middle">低</text>
+<rect x="300" y="380" width="78" height="38" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="339.0" y="406" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#6B7A8C" text-anchor="middle">低</text>
+<rect x="384" y="380" width="78" height="38" rx="6" fill="#F3F5F7" stroke="#8A99A8" stroke-width="1.6"/>
+<text x="423.0" y="406" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#6B7A8C" text-anchor="middle">低</text>
+<rect x="468" y="380" width="78" height="38" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="507.0" y="406" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#3A7D5E" text-anchor="middle">高</text>
+<text x="720" y="322" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#283747" text-anchor="start">相似度矩阵</text>
+<text x="720" y="348" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#3A7D5E" text-anchor="start">对角线 = 配对样本 → 拉近</text>
+<text x="720" y="370" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">其他格子 = 不配对 → 推远</text>
+<text x="450" y="442" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="middle">零样本分类：把类别名当文本，看图片与哪个文本向量最接近。</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="312" viewBox="0 0 980 312" role="img" aria-label="一次规范的机器学习流程">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="980" height="312" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">一次规范的机器学习流程</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">先划分数据，再预处理；测试集只用一次</text>
+<rect x="20" y="96" width="140" height="82" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="90" y="126" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#283747" text-anchor="middle">原始数据</text>
+<text x="90" y="150" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">文本 / 表格 / 图像</text>
+<line x1="162" y1="137" x2="196" y2="137" stroke="#4A6FA5" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="180" y="96" width="140" height="82" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="250" y="126" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#283747" text-anchor="middle">划分数据集</text>
+<text x="250" y="150" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">训练 / 验证 / 测试</text>
+<line x1="322" y1="137" x2="356" y2="137" stroke="#4A6FA5" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="340" y="96" width="140" height="82" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="410" y="126" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#283747" text-anchor="middle">训练集预处理</text>
+<text x="410" y="150" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">只用训练集拟合参数</text>
+<line x1="482" y1="137" x2="516" y2="137" stroke="#4A6FA5" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="500" y="96" width="140" height="82" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="570" y="126" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#283747" text-anchor="middle">训练模型</text>
+<text x="570" y="150" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">最小化训练损失</text>
+<line x1="642" y1="137" x2="676" y2="137" stroke="#4A6FA5" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="660" y="96" width="140" height="82" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="730" y="126" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#283747" text-anchor="middle">验证调参</text>
+<text x="730" y="150" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">选模型、调超参数</text>
+<line x1="802" y1="137" x2="836" y2="137" stroke="#4A6FA5" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="820" y="96" width="140" height="82" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="890" y="126" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#283747" text-anchor="middle">测试与部署</text>
+<text x="890" y="150" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">最终评估、监控</text>
+<rect x="40" y="218" width="900" height="54" rx="8" fill="#FBE9E7" stroke="#C0504D" stroke-width="1.6"/>
+<text x="70" y="241" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#C0504D" text-anchor="start">⚠ 正确顺序：先划分，再预处理</text>
+<text x="70" y="261" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="start">否则测试集的均值、方差等信息会泄漏进训练，评估结果虚高。</text>
+<text x="900" y="80" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="end">测试集只能用一次</text>
+</svg>

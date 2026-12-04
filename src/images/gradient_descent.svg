@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="348" viewBox="0 0 900 348" role="img" aria-label="梯度下降：沿着最陡下坡方向走">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="900" height="348" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">梯度下降：沿着最陡下坡方向走</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">损失像海拔，参数像位置，梯度告诉你往哪走</text>
+<line x1="80" y1="96" x2="80" y2="280" stroke="#DCE5EE" stroke-width="1.4"/>
+<line x1="80" y1="280" x2="650" y2="280" stroke="#DCE5EE" stroke-width="1.4"/>
+<text x="50" y="116" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="middle">损失 L</text>
+<text x="640" y="302" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="end">参数 w</text>
+<polyline points="80.0,29.575039999999973 85.6,36.93536 91.2,44.17599999999999 96.8,51.29696000000001 102.4,58.29824000000002 108.0,65.17984000000001 113.6,71.94175999999999 119.2,78.58399999999997 124.80000000000001,85.10656000000003 130.4,91.50944000000001 136.0,97.79263999999998 141.6,103.95615999999998 147.2,110.0 152.8,115.92416000000003 158.4,121.72864000000001 164.0,127.41344000000001 169.60000000000002,132.97856000000002 175.2,138.42400000000004 180.8,143.74976 186.4,148.95584 192.0,154.04224 197.6,159.00895999999997 203.2,163.856 208.8,168.58335999999997 214.4,173.19104 220.0,177.67904 225.6,182.04736 231.20000000000002,186.29600000000002 236.8,190.42496 242.39999999999998,194.43424 248.0,198.32384 253.6,202.09376 259.20000000000005,205.744 264.8,209.27456 270.4,212.68544000000003 276.0,215.97664 281.6,219.14816 287.2,222.2 292.8,225.13216 298.4,227.94464000000002 304.0,230.63744 309.6,233.21056 315.2,235.664 320.79999999999995,237.99776 326.4,240.21184 332.0,242.30624 337.6,244.28096 343.2,246.136 348.8,247.87136 354.4,249.48704 360.0,250.98304 365.6,252.35936 371.2,253.616 376.8,254.75296 382.40000000000003,255.77024 388.0,256.66784 393.6,257.44576 399.2,258.104 404.79999999999995,258.64256 410.4,259.06144 416.0,259.36064 421.59999999999997,259.54016 427.2,259.6 432.8,259.54016 438.40000000000003,259.36064 444.0,259.06144 449.6,258.64256 455.20000000000005,258.104 460.8,257.44576 466.4,256.66784 472.0,255.77024 477.59999999999997,254.75296 483.2,253.616 488.8,252.35936 494.4,250.98304 500.0,249.48704 505.6,247.87136 511.2,246.136 516.8,244.28096 522.4000000000001,242.30624 528.0,240.21184 533.6,237.99775999999997 539.2,235.66400000000002 544.8,233.21056000000002 550.4,230.63744 556.0,227.94464000000002 561.5999999999999,225.13216 567.2,222.2 572.8,219.14816 578.4000000000001,215.97664 584.0,212.68544 589.6,209.27456 595.2,205.74399999999997 600.8000000000001,202.09375999999997 606.4,198.32384000000002 612.0,194.43424000000002 617.6,190.42496 623.1999999999999,186.29600000000002 628.8,182.04736 634.4,177.67904 640.0,173.19104" fill="none" stroke="#4A6FA5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="102.4" cy="58.29824000000002" r="7" fill="#D9822B"/>
+<circle cx="169.60000000000002" cy="132.97856000000002" r="7" fill="#D9822B"/>
+<line x1="102.4" y1="60.29824000000002" x2="169.60000000000002" y2="130.97856000000002" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<circle cx="248.0" cy="198.32384" r="7" fill="#D9822B"/>
+<line x1="169.60000000000002" y1="134.97856000000002" x2="248.0" y2="196.32384" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<circle cx="315.2" cy="235.664" r="7" fill="#D9822B"/>
+<line x1="248.0" y1="200.32384" x2="315.2" y2="233.664" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<circle cx="371.2" cy="253.616" r="7" fill="#D9822B"/>
+<line x1="315.2" y1="237.664" x2="371.2" y2="251.616" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<circle cx="407.59999999999997" cy="258.86696" r="7" fill="#D9822B"/>
+<line x1="371.2" y1="255.616" x2="407.59999999999997" y2="256.86696" stroke="#D9822B" stroke-width="2" marker-end="url(#ar-orange)"/>
+<text x="427.2" y="243.60000000000002" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#3A7D5E" text-anchor="middle">最优点</text>
+<text x="192.0" y="130.04224" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">步长 = 学习率</text>
+<text x="516.8" y="226.28096" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">梯度：最陡方向</text>
+<rect x="668" y="96" width="208" height="172" rx="10" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="684" y="124" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="bold" fill="#283747" text-anchor="start">三个关键量</text>
+<text x="684" y="152" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="start">梯度：往哪走</text>
+<text x="684" y="177" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#283747" text-anchor="start">学习率：走多大</text>
+<text x="684" y="202" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#C0504D" text-anchor="start">太大 → 震荡 / 发散</text>
+<text x="684" y="227" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#6B7A8C" text-anchor="start">太小 → 收敛很慢</text>
+<text x="684" y="252" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="normal" fill="#3A7D5E" text-anchor="start">合适 → 稳定下降</text>
+</svg>

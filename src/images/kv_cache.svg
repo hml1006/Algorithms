@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" aria-label="KV Cache：生成时避免重复计算">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="404" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">KV Cache：生成时避免重复计算</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">历史 token 的 Key/Value 不变，缓存后每步只算新 token</text>
+<text x="40" y="92" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#C0504D" text-anchor="start">没有 KV Cache：每步重算整个前缀</text>
+<text x="40" y="130" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">第 1 步</text>
+<rect x="112" y="108" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="137" y="129" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t1</text>
+<text x="40" y="176" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">第 2 步</text>
+<rect x="112" y="154" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="137" y="175" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t1</text>
+<rect x="170" y="154" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="195" y="175" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t2</text>
+<text x="40" y="222" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">第 3 步</text>
+<rect x="112" y="200" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="137" y="221" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t1</text>
+<rect x="170" y="200" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="195" y="221" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t2</text>
+<rect x="228" y="200" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="253" y="221" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t3</text>
+<text x="40" y="268" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">第 4 步</text>
+<rect x="112" y="246" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="137" y="267" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t1</text>
+<rect x="170" y="246" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="195" y="267" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t2</text>
+<rect x="228" y="246" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="253" y="267" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t3</text>
+<rect x="286" y="246" width="50" height="32" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="311" y="267" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t4</text>
+<text x="40" y="310" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">重复计算累积成大量浪费</text>
+<text x="520" y="92" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="bold" fill="#3A7D5E" text-anchor="start">有 KV Cache：只算新 token</text>
+<text x="520" y="118" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">已缓存的历史 K / V（复用）</text>
+<rect x="520" y="130" width="54" height="36" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="547" y="153" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9.5" font-weight="normal" fill="#283747" text-anchor="middle">K1/V1</text>
+<rect x="582" y="130" width="54" height="36" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="609" y="153" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9.5" font-weight="normal" fill="#283747" text-anchor="middle">K2/V2</text>
+<rect x="644" y="130" width="54" height="36" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="671" y="153" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9.5" font-weight="normal" fill="#283747" text-anchor="middle">K3/V3</text>
+<line x1="600" y1="172" x2="600" y2="198" stroke="#3A7D5E" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="520" y="204" width="240" height="40" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="640" y="230" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">本步只算新 token 的 Q、K、V</text>
+<text x="520" y="272" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">新 K/V 追加进缓存，供后续步骤复用</text>
+<rect x="520" y="292" width="300" height="40" rx="6" fill="#E8F5EE" stroke="#3A7D5E" stroke-width="1.6"/>
+<text x="670" y="318" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#3A7D5E" text-anchor="middle">代价：显存随序列长度增长</text>
+<text x="480" y="372" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11.5" font-weight="normal" fill="#6B7A8C" text-anchor="middle">序列越长、层数越多、头数越多，KV Cache 越大——这是长上下文推理昂贵的原因之一。</text>
+</svg>

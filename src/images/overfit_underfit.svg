@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="348" viewBox="0 0 900 348" role="img" aria-label="欠拟合、合适与过拟合">
+<defs>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="ar-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A99A8"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="900" height="348" fill="url(#bg)"/>
+<text x="24" y="34" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">欠拟合、合适与过拟合</text>
+<text x="24" y="58" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="normal" fill="#6B7A8C" text-anchor="start">同样是拟合曲线：太简单学不到规律，太复杂会把噪声也记住</text>
+<line x1="68" y1="92" x2="68" y2="258" stroke="#DCE5EE" stroke-width="1.4"/>
+<line x1="68" y1="258" x2="268" y2="258" stroke="#DCE5EE" stroke-width="1.4"/>
+<polyline points="68,241.2 268,241.2" fill="none" stroke="#C0504D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.0" cy="189.63400000000001" r="5" fill="#4A6FA5"/>
+<circle cx="108.0" cy="207.85" r="5" fill="#4A6FA5"/>
+<circle cx="132.0" cy="233.994" r="5" fill="#4A6FA5"/>
+<circle cx="158.0" cy="236.4125" r="5" fill="#4A6FA5"/>
+<circle cx="178.0" cy="245.4125" r="5" fill="#4A6FA5"/>
+<circle cx="204.0" cy="227.994" r="5" fill="#4A6FA5"/>
+<circle cx="228.0" cy="216.85" r="5" fill="#4A6FA5"/>
+<circle cx="252.0" cy="181.634" r="5" fill="#4A6FA5"/>
+<text x="168" y="290" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#C0504D" text-anchor="middle">欠拟合</text>
+<text x="168" y="311" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">高偏差：训练集都学不好</text>
+<text x="168" y="330" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#6B7A8C" text-anchor="middle">模型复杂度 →</text>
+<line x1="358" y1="92" x2="358" y2="258" stroke="#DCE5EE" stroke-width="1.4"/>
+<line x1="358" y1="258" x2="558" y2="258" stroke="#DCE5EE" stroke-width="1.4"/>
+<polyline points="358.0,162.45 363.0,170.128125 368.0,177.41250000000002 373.0,184.30312500000002 378.0,190.8 383.0,196.903125 388.0,202.6125 393.0,207.928125 398.0,212.85 403.0,217.37812499999998 408.0,221.5125 413.0,225.253125 418.0,228.6 423.0,231.553125 428.0,234.11249999999998 433.0,236.278125 438.0,238.04999999999998 443.0,239.428125 448.0,240.4125 453.0,241.00312499999998 458.0,241.2 463.0,241.00312499999998 468.0,240.4125 473.0,239.428125 478.0,238.04999999999998 483.0,236.278125 488.0,234.11249999999998 493.0,231.55312499999997 498.0,228.60000000000002 503.0,225.253125 508.0,221.5125 513.0,217.37812499999998 518.0,212.85 523.0,207.928125 528.0,202.6125 533.0,196.903125 538.0,190.8 543.0,184.30312499999997 548.0,177.41250000000002 553.0,170.128125 558.0,162.45" fill="none" stroke="#3A7D5E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="374.0" cy="189.63400000000001" r="5" fill="#4A6FA5"/>
+<circle cx="398.0" cy="207.85" r="5" fill="#4A6FA5"/>
+<circle cx="422.0" cy="233.994" r="5" fill="#4A6FA5"/>
+<circle cx="448.0" cy="236.4125" r="5" fill="#4A6FA5"/>
+<circle cx="468.0" cy="245.4125" r="5" fill="#4A6FA5"/>
+<circle cx="494.0" cy="227.994" r="5" fill="#4A6FA5"/>
+<circle cx="518.0" cy="216.85" r="5" fill="#4A6FA5"/>
+<circle cx="542.0" cy="181.634" r="5" fill="#4A6FA5"/>
+<text x="458" y="290" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#3A7D5E" text-anchor="middle">合适</text>
+<text x="458" y="311" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">偏差与方差平衡</text>
+<text x="458" y="330" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#6B7A8C" text-anchor="middle">模型复杂度 →</text>
+<line x1="648" y1="92" x2="648" y2="258" stroke="#DCE5EE" stroke-width="1.4"/>
+<line x1="648" y1="258" x2="848" y2="258" stroke="#DCE5EE" stroke-width="1.4"/>
+<polyline points="648.0,162.45 650.5,172.30997114703166 653.0,181.62309342375087 655.5,189.97462645758506 658.0,197.0146435321441 660.5,202.48430741887105 663.0,206.23530634212884 665.5,208.24099064029465 668.0,208.59837387624884 670.5,207.52084813481633 673.0,205.32216051203196 675.5,202.39285399407242 678.0,199.17094176911493 680.5,196.10901702417658 683.0,193.64026793673597 685.5,192.145949779344 688.0,191.9267566415066 690.5,193.18024245270408 693.0,195.9859867512511 695.5,200.29961909439845 698.0,205.95615081389593 700.5,212.68236393706698 703.0,220.1173269951701 705.5,227.83949719669948 708.0,235.39837387624883 710.5,242.34832637643123 713.0,248.28205624320066 715.5,252.8611810741518 718.0,255.84164349309302 720.5,257.0920373030084 723.0,256.6034747152483 725.5,254.49025372937638 728.0,250.9812755504344 730.5,246.40285650570488 733.0,241.1542251060126 735.5,235.6775441656452 738.0,230.42470900573 740.5,225.8234148482753 743.0,222.24504138420997 745.5,219.97676604801975 748.0,219.2 750.5,219.97676604801973 753.0,222.24504138420997 755.5,225.82341484827526 758.0,230.42470900572997 760.5,235.67754416564517 763.0,241.15422510601255 765.5,246.40285650570485 768.0,250.9812755504344 770.5,254.4902537293764 773.0,256.6034747152483 775.5,257.09203730300834 778.0,255.84164349309302 780.5,252.8611810741518 783.0,248.28205624320063 785.5,242.34832637643123 788.0,235.3983738762489 790.5,227.8394971966995 793.0,220.1173269951701 795.5,212.68236393706698 798.0,205.95615081389593 800.5,200.2996190943985 803.0,195.9859867512511 805.5,193.18024245270408 808.0,191.9267566415066 810.5,192.145949779344 813.0,193.64026793673594 815.5,196.10901702417652 818.0,199.1709417691149 820.5,202.39285399407245 823.0,205.32216051203193 825.5,207.52084813481633 828.0,208.59837387624881 830.5,208.24099064029468 833.0,206.23530634212878 835.5,202.48430741887105 838.0,197.01464353214416 840.5,189.97462645758506 843.0,181.6230934237509 845.5,172.3099711470316 848.0,162.45000000000002" fill="none" stroke="#D9822B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="664.0" cy="189.63400000000001" r="5" fill="#4A6FA5"/>
+<circle cx="688.0" cy="207.85" r="5" fill="#4A6FA5"/>
+<circle cx="712.0" cy="233.994" r="5" fill="#4A6FA5"/>
+<circle cx="738.0" cy="236.4125" r="5" fill="#4A6FA5"/>
+<circle cx="758.0" cy="245.4125" r="5" fill="#4A6FA5"/>
+<circle cx="784.0" cy="227.994" r="5" fill="#4A6FA5"/>
+<circle cx="808.0" cy="216.85" r="5" fill="#4A6FA5"/>
+<circle cx="832.0" cy="181.634" r="5" fill="#4A6FA5"/>
+<text x="748" y="290" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="bold" fill="#D9822B" text-anchor="middle">过拟合</text>
+<text x="748" y="311" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">高方差：训练集很好，新数据很差</text>
+<text x="748" y="330" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#6B7A8C" text-anchor="middle">模型复杂度 →</text>
+</svg>
