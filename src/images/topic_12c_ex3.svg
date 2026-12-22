@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="例：实现 XOR 卷积">
+<defs>
+<linearGradient id="app-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7A8C"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="440" fill="url(#app-bg)"/>
+<rect x="24.0" y="20.0" width="86.0" height="24.0" rx="12" fill="#4A6FA5" stroke="none" stroke-width="0"/>
+<text x="67.0" y="37.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">章节图解</text>
+<text x="122.0" y="38.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">例：实现 XOR 卷积</text>
+<text x="24.0" y="66.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">第 12 章 · OI/ACM 竞赛专题</text>
+<rect x="24.0" y="84.0" width="430.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="44.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">结构图解</text>
+<text x="44.0" y="138.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#283747" text-anchor="start">FWT 模板</text>
+<line x1="44.0" y1="150.0" x2="434.0" y2="150.0" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="88.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#6B7A8C" text-anchor="end">A</text>
+<rect x="99.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="115.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<rect x="133.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="149.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="167.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="183.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<rect x="201.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="217.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<rect x="235.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="251.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="269.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="285.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="303.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="319.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<rect x="337.0" y="198.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="353.0" y="220.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<text x="234.0" y="244.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="middle">⊕</text>
+<text x="88.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#6B7A8C" text-anchor="end">B</text>
+<rect x="99.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="115.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="133.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="149.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<rect x="167.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="183.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<rect x="201.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="217.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="235.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="251.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<rect x="269.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="285.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="303.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="319.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="337.0" y="252.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="353.0" y="274.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">1</text>
+<text x="234.0" y="298.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="middle">=</text>
+<text x="88.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#6B7A8C" text-anchor="end">A⊕B</text>
+<rect x="99.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="115.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">1</text>
+<rect x="133.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="149.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">1</text>
+<rect x="167.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="183.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="201.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="217.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">1</text>
+<rect x="235.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="251.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">1</text>
+<rect x="269.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/>
+<text x="285.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">0</text>
+<rect x="303.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="319.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">1</text>
+<rect x="337.0" y="306.0" width="32.0" height="34.0" rx="4" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="353.0" y="328.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">1</text>
+<text x="239.0" y="176.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="middle">XOR 卷积：先 FWT，再逐点相乘</text>
+<rect x="474.0" y="84.0" width="462.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="494.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">核心要点</text>
+<rect x="490.0" y="134.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">数组 A、B</text>
+<line x1="670.0" y1="153.0" x2="700.0" y2="153.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="134.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">待卷积序列</text>
+<rect x="490.0" y="190.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">FWT 变换</text>
+<line x1="670.0" y1="209.0" x2="700.0" y2="209.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="190.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">按位蝶形</text>
+<rect x="490.0" y="246.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">逆变换</text>
+<line x1="670.0" y1="265.0" x2="700.0" y2="265.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="246.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">逐点乘后还原</text>
+<rect x="494.0" y="308.0" width="422.0" height="88.0" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="510.0" y="332.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="start">一句话理解</text>
+<text x="510.0" y="354.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">正变换 → 逐点乘 → 逆变换，O(n log n)。</text>
+</svg>
