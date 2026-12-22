@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="哈希表的现实应用：Redis 缓存键值">
+<defs>
+<linearGradient id="app-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7A8C"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="440" fill="url(#app-bg)"/>
+<rect x="24.0" y="20.0" width="86.0" height="24.0" rx="12" fill="#4A6FA5" stroke="none" stroke-width="0"/>
+<text x="67.0" y="37.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">现实应用</text>
+<text x="122.0" y="38.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">哈希表 · Redis 缓存键值</text>
+<text x="24.0" y="66.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">把真实场景映射到算法模型，看看它是怎么发挥作用的</text>
+<rect x="24.0" y="84.0" width="430.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="44.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">现实场景</text>
+<text x="44.0" y="138.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#283747" text-anchor="start">Redis 缓存键值</text>
+<line x1="44.0" y1="150.0" x2="434.0" y2="150.0" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="239.0" y="174.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="middle">O(1) 定位桶，冲突时挂链</text>
+<rect x="100.0" y="192.0" width="62.0" height="32.0" rx="7" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/><text x="131.0" y="211.2" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="normal" fill="#283747" text-anchor="middle">user:1</text>
+<rect x="172.0" y="192.0" width="62.0" height="32.0" rx="7" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/><text x="203.0" y="211.2" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="normal" fill="#283747" text-anchor="middle">user:2</text>
+<rect x="244.0" y="192.0" width="62.0" height="32.0" rx="7" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/><text x="275.0" y="211.2" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="normal" fill="#283747" text-anchor="middle">user:3</text>
+<rect x="316.0" y="192.0" width="62.0" height="32.0" rx="7" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.4"/><text x="347.0" y="211.2" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="normal" fill="#283747" text-anchor="middle">user:4</text>
+<rect x="78.0" y="252.0" width="58.0" height="38.0" rx="6" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.5"/>
+<text x="107.0" y="275.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">桶 0</text>
+<rect x="144.0" y="252.0" width="58.0" height="38.0" rx="6" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.5"/>
+<text x="173.0" y="275.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">桶 1</text>
+<line x1="173.0" y1="292.0" x2="173.0" y2="304.0" stroke="#D9822B" stroke-width="1.3" marker-end="url(#arr-orange)"/>
+<rect x="150.0" y="306.0" width="46.0" height="22.0" rx="7" fill="#FFFFFF" stroke="#D9822B" stroke-width="1.4"/><text x="173.0" y="319.9" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" font-weight="normal" fill="#283747" text-anchor="middle">user:1</text>
+<line x1="173.0" y1="320.0" x2="173.0" y2="332.0" stroke="#D9822B" stroke-width="1.3" marker-end="url(#arr-orange)"/>
+<rect x="150.0" y="334.0" width="46.0" height="22.0" rx="7" fill="#FFFFFF" stroke="#D9822B" stroke-width="1.4"/><text x="173.0" y="347.9" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" font-weight="normal" fill="#283747" text-anchor="middle">user:3</text>
+<rect x="210.0" y="252.0" width="58.0" height="38.0" rx="6" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.5"/>
+<text x="239.0" y="275.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">桶 2</text>
+<rect x="276.0" y="252.0" width="58.0" height="38.0" rx="6" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.5"/>
+<text x="305.0" y="275.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">桶 3</text>
+<line x1="305.0" y1="292.0" x2="305.0" y2="304.0" stroke="#4A6FA5" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<rect x="282.0" y="306.0" width="46.0" height="22.0" rx="7" fill="#FFFFFF" stroke="#4A6FA5" stroke-width="1.4"/><text x="305.0" y="319.9" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" font-weight="normal" fill="#283747" text-anchor="middle">user:2</text>
+<rect x="342.0" y="252.0" width="58.0" height="38.0" rx="6" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.5"/>
+<text x="371.0" y="275.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">桶 4</text>
+<line x1="371.0" y1="292.0" x2="371.0" y2="304.0" stroke="#4A6FA5" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<rect x="348.0" y="306.0" width="46.0" height="22.0" rx="7" fill="#FFFFFF" stroke="#4A6FA5" stroke-width="1.4"/><text x="371.0" y="319.9" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" font-weight="normal" fill="#283747" text-anchor="middle">user:4</text>
+<text x="239.0" y="390.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">负载因子过高时扩容并重新哈希</text>
+<rect x="474.0" y="84.0" width="462.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="494.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">场景 → 算法映射</text>
+<rect x="490.0" y="134.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">缓存键 key</text>
+<line x1="670.0" y1="153.0" x2="700.0" y2="153.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="134.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">哈希表键</text>
+<rect x="490.0" y="190.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">算出桶下标</text>
+<line x1="670.0" y1="209.0" x2="700.0" y2="209.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="190.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">哈希函数</text>
+<rect x="490.0" y="246.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">冲突元素挂在同桶</text>
+<line x1="670.0" y1="265.0" x2="700.0" y2="265.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="246.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">链地址法</text>
+<rect x="494.0" y="308.0" width="422.0" height="88.0" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="510.0" y="332.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="start">核心启示</text>
+<text x="510.0" y="354.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">平均 O(1) 的读写让哈希表成为缓存、字典、去重和计数的主力</text>
+<text x="510.0" y="371.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">结构。</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="字典树 / 前缀树的现实应用：搜索框自动补全">
+<defs>
+<linearGradient id="app-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7A8C"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="440" fill="url(#app-bg)"/>
+<rect x="24.0" y="20.0" width="86.0" height="24.0" rx="12" fill="#4A6FA5" stroke="none" stroke-width="0"/>
+<text x="67.0" y="37.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">现实应用</text>
+<text x="122.0" y="38.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">字典树 / 前缀树 · 搜索框自动补全</text>
+<text x="24.0" y="66.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">把真实场景映射到算法模型，看看它是怎么发挥作用的</text>
+<rect x="24.0" y="84.0" width="430.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="44.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">现实场景</text>
+<text x="44.0" y="138.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#283747" text-anchor="start">搜索框自动补全</text>
+<line x1="44.0" y1="150.0" x2="434.0" y2="150.0" stroke="#D8E1EA" stroke-width="1.2"/>
+<line x1="239.0" y1="202.0" x2="140.5" y2="228.0" stroke="#D9822B" stroke-width="2.2"/>
+<text x="197.8" y="215.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#D9822B" text-anchor="start">a</text>
+<line x1="239.0" y1="202.0" x2="239.0" y2="228.0" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="247.0" y="215.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#6B7A8C" text-anchor="start">p</text>
+<line x1="239.0" y1="202.0" x2="337.5" y2="228.0" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="296.2" y="215.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#6B7A8C" text-anchor="start">t</text>
+<line x1="140.5" y1="256.0" x2="140.5" y2="282.0" stroke="#D9822B" stroke-width="2.2"/>
+<text x="148.5" y="269.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#D9822B" text-anchor="start">p</text>
+<line x1="140.5" y1="310.0" x2="140.5" y2="336.0" stroke="#D9822B" stroke-width="2.2"/>
+<text x="148.5" y="323.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#D9822B" text-anchor="start">p</text>
+<line x1="239.0" y1="256.0" x2="239.0" y2="282.0" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="247.0" y="269.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#6B7A8C" text-anchor="start">e</text>
+<line x1="337.5" y1="256.0" x2="337.5" y2="282.0" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="345.5" y="269.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#6B7A8C" text-anchor="start">o</text>
+<circle cx="239.0" cy="188.0" r="15.0" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.5"/>
+<text x="239.0" y="192.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">根</text>
+<circle cx="140.5" cy="242.0" r="15.0" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.5"/>
+<text x="140.5" y="246.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">a</text>
+<circle cx="239.0" cy="242.0" r="15.0" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.5"/>
+<text x="239.0" y="246.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">p</text>
+<circle cx="337.5" cy="242.0" r="15.0" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.5"/>
+<text x="337.5" y="246.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">t</text>
+<circle cx="140.5" cy="296.0" r="15.0" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.5"/>
+<text x="140.5" y="300.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">p</text>
+<circle cx="140.5" cy="350.0" r="15.0" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.5"/>
+<text x="140.5" y="354.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">p</text>
+<circle cx="239.0" cy="296.0" r="15.0" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.5"/>
+<text x="239.0" y="300.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">e</text>
+<circle cx="337.5" cy="296.0" r="15.0" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.5"/>
+<text x="337.5" y="300.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">o</text>
+<text x="239.0" y="390.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="middle">输入前缀 ap，沿路径找到所有候选词</text>
+<rect x="474.0" y="84.0" width="462.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="494.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">场景 → 算法映射</text>
+<rect x="490.0" y="134.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">一个字符</text>
+<line x1="670.0" y1="153.0" x2="700.0" y2="153.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="134.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">一条边</text>
+<rect x="490.0" y="190.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">输入的前缀</text>
+<line x1="670.0" y1="209.0" x2="700.0" y2="209.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="190.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">从根出发的路径</text>
+<rect x="490.0" y="246.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">补全候选词</text>
+<line x1="670.0" y1="265.0" x2="700.0" y2="265.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="246.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">节点的子树</text>
+<rect x="494.0" y="308.0" width="422.0" height="88.0" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="510.0" y="332.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="start">核心启示</text>
+<text x="510.0" y="354.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">公共前缀只存一次，查询与词长成正比，适合词典、自动补全和路</text>
+<text x="510.0" y="371.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">由表。</text>
+</svg>

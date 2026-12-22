@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="模拟退火算法的现实应用：芯片布线与路径优化">
+<defs>
+<linearGradient id="app-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7A8C"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="440" fill="url(#app-bg)"/>
+<rect x="24.0" y="20.0" width="86.0" height="24.0" rx="12" fill="#4A6FA5" stroke="none" stroke-width="0"/>
+<text x="67.0" y="37.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">现实应用</text>
+<text x="122.0" y="38.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">模拟退火算法 · 芯片布线与路径优化</text>
+<text x="24.0" y="66.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">把真实场景映射到算法模型，看看它是怎么发挥作用的</text>
+<rect x="24.0" y="84.0" width="430.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="44.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">现实场景</text>
+<text x="44.0" y="138.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#283747" text-anchor="start">芯片布线与路径优化</text>
+<line x1="44.0" y1="150.0" x2="434.0" y2="150.0" stroke="#D8E1EA" stroke-width="1.2"/>
+<polyline points="62.0,222.5 67.9,222.6 73.8,222.7 79.7,222.9 85.6,223.3 91.5,224.2 97.4,225.6 103.3,228.0 109.2,231.8 115.1,237.3 121.0,244.6 126.9,253.9 132.8,264.7 138.7,276.1 144.6,286.9 150.5,295.7 156.4,301.2 162.3,302.5 168.2,299.4 174.1,292.5 180.0,282.8 185.9,271.6 191.8,260.4 197.7,250.2 203.6,241.9 209.5,235.6 215.4,231.4 221.3,229.1 227.2,228.4 233.1,229.2 239.0,231.5 244.9,235.2 250.8,240.4 256.7,247.3 262.6,255.9 268.5,266.1 274.4,277.8 280.3,290.6 286.2,303.6 292.1,316.3 298.0,327.7 303.9,336.8 309.8,343.0 315.7,345.6 321.6,344.5 327.5,339.7 333.4,331.6 339.3,321.1 345.2,308.8 351.1,295.8 357.0,282.8 362.9,270.7 368.8,259.8 374.7,250.5 380.6,242.8 386.5,236.8 392.4,232.3 398.3,229.0 404.2,226.7 410.1,225.1 416.0,224.1" fill="none" stroke="#4A6FA5" stroke-width="2.2"/>
+<line x1="58.0" y1="368.0" x2="420.0" y2="368.0" stroke="#6B7A8C" stroke-width="1.2"/>
+<circle cx="161.1" cy="302.6" r="5.5" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.6"/>
+<text x="161.1" y="322.6" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#6B7A8C" text-anchor="middle">局部最优</text>
+<circle cx="316.9" cy="345.7" r="5.5" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.6"/>
+<text x="316.9" y="365.7" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#D9822B" text-anchor="middle">全局最优</text>
+<text x="239.0" y="176.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="middle">允许暂时变差，才能跳出局部最优</text>
+<text x="239.0" y="390.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">温度越高越容易接受差解，随后慢慢降温</text>
+<rect x="474.0" y="84.0" width="462.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="494.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">场景 → 算法映射</text>
+<rect x="490.0" y="134.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">一个可行方案</text>
+<line x1="670.0" y1="153.0" x2="700.0" y2="153.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="134.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">解</text>
+<rect x="490.0" y="190.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">随机调整方案</text>
+<line x1="670.0" y1="209.0" x2="700.0" y2="209.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="190.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">邻域搜索</text>
+<rect x="490.0" y="246.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">以概率接受变差解</text>
+<line x1="670.0" y1="265.0" x2="700.0" y2="265.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="246.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">温度控制</text>
+<rect x="494.0" y="308.0" width="422.0" height="88.0" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="510.0" y="332.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="start">核心启示</text>
+<text x="510.0" y="354.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">用“先大胆探索、后逐渐保守”的策略跳出局部最优，适合组合优</text>
+<text x="510.0" y="371.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">化和函数寻优。</text>
+</svg>

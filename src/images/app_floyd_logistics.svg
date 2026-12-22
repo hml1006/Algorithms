@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="Floyd-Warshall 算法的现实应用：全城物流时效表">
+<defs>
+<linearGradient id="app-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFE"/><stop offset="1" stop-color="#F4F7FA"/></linearGradient>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A6FA5"/></marker>
+<marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A7D5E"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0504D"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker>
+<marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7A8C"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="440" fill="url(#app-bg)"/>
+<rect x="24.0" y="20.0" width="86.0" height="24.0" rx="12" fill="#4A6FA5" stroke="none" stroke-width="0"/>
+<text x="67.0" y="37.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">现实应用</text>
+<text x="122.0" y="38.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="bold" fill="#283747" text-anchor="start">Floyd-Warshall 算法 · 全城物流时效表</text>
+<text x="24.0" y="66.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="start">把真实场景映射到算法模型，看看它是怎么发挥作用的</text>
+<rect x="24.0" y="84.0" width="430.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="44.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">现实场景</text>
+<text x="44.0" y="138.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="bold" fill="#283747" text-anchor="start">全城物流时效表</text>
+<line x1="44.0" y1="150.0" x2="434.0" y2="150.0" stroke="#D8E1EA" stroke-width="1.2"/>
+<line x1="95.9" y1="249.8" x2="153.6" y2="207.7" stroke="#D9822B" stroke-width="2.2"/>
+<circle cx="124.7" cy="228.8" r="10.0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="124.7" y="232.8" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="bold" fill="#D9822B" text-anchor="middle">5</text>
+<line x1="184.4" y1="204.6" x2="246.3" y2="233.4" stroke="#D9822B" stroke-width="2.2"/>
+<circle cx="215.4" cy="219.0" r="10.0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="215.4" y="223.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="bold" fill="#D9822B" text-anchor="middle">4</text>
+<line x1="94.9" y1="272.4" x2="162.4" y2="331.6" stroke="#D8E1EA" stroke-width="1.4"/>
+<circle cx="128.7" cy="302.0" r="10.0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="128.7" y="306.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="bold" fill="#6B7A8C" text-anchor="middle">6</text>
+<line x1="187.6" y1="329.7" x2="251.0" y2="254.7" stroke="#D9822B" stroke-width="2.2"/>
+<circle cx="219.3" cy="292.2" r="10.0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="219.3" y="296.2" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="bold" fill="#D9822B" text-anchor="middle">3</text>
+<line x1="99.3" y1="262.5" x2="363.0" y2="292.6" stroke="#D8E1EA" stroke-width="1.4"/>
+<circle cx="231.1" cy="277.6" r="10.0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="231.1" y="281.6" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="9" font-weight="bold" fill="#6B7A8C" text-anchor="middle">4</text>
+<circle cx="81.4" cy="260.5" r="18.0" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.7"/>
+<text x="81.4" y="264.5" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">北京</text>
+<circle cx="168.1" cy="197.0" r="18.0" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.7"/>
+<text x="168.1" y="201.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">上海</text>
+<circle cx="262.6" cy="241.0" r="18.0" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.7"/>
+<text x="262.6" y="245.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">广州</text>
+<circle cx="176.0" cy="343.4" r="18.0" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.7"/>
+<text x="176.0" y="347.4" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="bold" fill="#283747" text-anchor="middle">成都</text>
+<circle cx="380.8" cy="294.6" r="18.0" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.7"/>
+<text x="380.8" y="298.6" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="10" font-weight="normal" fill="#283747" text-anchor="middle">西安</text>
+<text x="239.0" y="174.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="middle">枚举中转点 k，更新所有 i→j</text>
+<text x="239.0" y="390.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#6B7A8C" text-anchor="middle">中转点 k 让 i→k→j 可能更短</text>
+<rect x="474.0" y="84.0" width="462.0" height="332.0" rx="14" fill="#FFFFFF" stroke="#D8E1EA" stroke-width="1.4"/>
+<text x="494.0" y="112.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="bold" fill="#4A6FA5" text-anchor="start">场景 → 算法映射</text>
+<rect x="490.0" y="134.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">城市</text>
+<line x1="670.0" y1="153.0" x2="700.0" y2="153.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="134.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="158.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">图的顶点</text>
+<rect x="490.0" y="190.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">运输时间</text>
+<line x1="670.0" y1="209.0" x2="700.0" y2="209.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="190.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="214.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">边权</text>
+<rect x="490.0" y="246.0" width="176.0" height="38.0" rx="8" fill="#F2F5F8" stroke="#D8E1EA" stroke-width="1.2"/>
+<text x="578.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="middle">允许经过的中转城市</text>
+<line x1="670.0" y1="265.0" x2="700.0" y2="265.0" stroke="#D9822B" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<rect x="706.0" y="246.0" width="212.0" height="38.0" rx="8" fill="#EAF1FB" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="812.0" y="270.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#283747" text-anchor="middle">外层循环 k</text>
+<rect x="494.0" y="308.0" width="422.0" height="88.0" rx="10" fill="#FDF0E2" stroke="#D9822B" stroke-width="1.4"/>
+<text x="510.0" y="332.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="bold" fill="#D9822B" text-anchor="start">核心启示</text>
+<text x="510.0" y="354.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">代码只有三重循环，O(n³) 一次求出全源最短路；适合稠密小图</text>
+<text x="510.0" y="371.0" font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="normal" fill="#283747" text-anchor="start">。</text>
+</svg>
